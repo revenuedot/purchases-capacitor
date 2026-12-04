@@ -2,7 +2,7 @@
   "note": "Fork of RevenueCat's MIT SDK, maintained by RevenueDot, not affiliated with RevenueCat.",
   "pipeline": "https://github.com/revenuedot/revenuedot/tree/main/scripts/forks",
   "rules": "scripts/forks/rules/purchases-capacitor.json",
-  "rulesSha256": "9ea7d670f260d6e37b652be49f6fd69fb524524bac71d09369566fa33b3ef0ac",
+  "rulesSha256": "04e8067dbcc7e467df30b794f0951bc8f677d4424ad250eeb40b29d3d3d08afd",
   "upstream": {
     "repo": "https://github.com/RevenueCat/purchases-capacitor",
     "mergeBase": "7eb5e1d8aa7c5b8e4ba3fdb7b9d05bfe77b25f8f"
