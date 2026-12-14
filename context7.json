@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/revenuedot/purchases-capacitor",
+  "public_key": "pk_bQlaEnUdkFxIBXScHleVi",
   "projectTitle": "RevenueDot Capacitor SDK",
   "description": "RevenueDot's MIT fork of RevenueCat's Capacitor SDK (also for Ionic), pointed at RevenueDot, the open-source RevenueCat alternative for in-app purchases and subscriptions.",
   "folders": [],
